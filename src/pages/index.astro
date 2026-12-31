@@ -1,0 +1,85 @@
+---
+import '../site.css';
+const li = 'https://www.linkedin.com/in/moustafa-abouelkheir-b45b23250/';
+const gh = 'https://github.com/MoustafaAboElkheir';
+const mail = 'mailto:moustafa-aboul-kheir@outlook.com';
+const desc = 'AI and machine learning engineer. MSc Artificial Intelligence (Distinction), University of Essex. Computer vision and explainable AI.';
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Moustafa AbouElkheir, AI and Machine Learning Engineer</title>
+<meta name="description" content={desc} />
+<meta property="og:title" content="Moustafa AbouElkheir, AI and Machine Learning Engineer" />
+<meta property="og:description" content={desc} />
+<meta property="og:image" content="https://moustafaaboelkheir.github.io/og.png" />
+<meta property="og:type" content="website" /><meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://moustafaaboelkheir.github.io/" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="#main">Moustafa AbouElkheir</a>
+  <nav aria-label="Main"><a href="#bt">BT research</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="/Moustafa_AbouElkheir_CV.pdf">CV</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <canvas id="lines" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <h1>AI that shows its working</h1>
+    <p>I’m Moustafa, an AI and machine learning engineer. I build computer vision systems whose decisions can be checked by the people who rely on them.</p>
+    <p class="actions"><a class="btn" href="#bt">See my work</a><a class="btn quiet" href="/Moustafa_AbouElkheir_CV.pdf">Read my CV</a></p>
+  </div>
+</section>
+
+<section id="bt" class="wrap">
+  <div class="lead">
+    <h2>AI research with BT</h2>
+    <p class="meta">AI Researcher, January to September 2026. A full-time MSc industry project with the University of Essex, supervised by Professor Hani Hagras.</p>
+  </div>
+  <div class="cols">
+    <p>I led an applied research project in explainable computer vision, from defining the problem to evaluating a working proof of concept. The question behind it interests me most in AI: how can a system help engineers and also show them why it decided what it did?</p>
+    <p>The work is covered by a confidentiality agreement, so I describe my role here and leave out the methods, data and results. I’m glad to talk about how I work.</p>
+  </div>
+  <div class="cols three">
+    <div><h3>Research and design</h3><p>Turned an open industrial question into a clear plan, an architecture and a proof of concept in Python.</p></div>
+    <div><h3>Careful evaluation</h3><p>Used held-out data, repeated runs and statistical tests, and reported plainly what the evidence did and did not support.</p></div>
+    <div><h3>Clear delivery</h3><p>Wrote code, documentation and reports, and presented to technical and non-technical audiences.</p></div>
+  </div>
+</section>
+
+<section id="projects" class="band"><div class="wrap">
+  <h2>Two more projects</h2>
+  <article>
+    <div><h3>Generating ECG signals with GANs</h3><p class="meta">Group project, University of Essex, 2026</p></div>
+    <div><p>Medical data is scarce and private, so our team trained a generative adversarial network to synthesise heart signals from the public PhysioNet 2017 recordings.</p>
+    <p>I owned the signal pipeline: filtering, normalising and cutting recordings into 26,319 ten-second windows. I also built the discriminator, a PyTorch CNN trained against a BiLSTM generator. I kept a simpler version over a deeper one, because a discriminator that wins too easily stops the generator learning.</p>
+    <p>The team’s final model met all three of our acceptance thresholds on held-out data: RMSE 0.298, PRD 63.89% and Fréchet distance 0.358. The signals still lacked the clear shape of a real heartbeat, which shows why numbers alone are not enough to judge generated medical data.</p></div>
+  </article>
+  <article>
+    <div><h3>An offline agentic data scientist</h3><p class="meta">Data Science and Decision Making module, University of Essex, 2026</p></div>
+    <div><p>Give it a spreadsheet it has never seen. It profiles the data, plans, trains and compares models, then reviews its own result and tries again if the result is weak. Every plan and score is saved.</p>
+    <p>It uses rules and memory of past runs, with no language model. It builds on a starter framework by Dr Haider Raza; my work was substantially extending the planning, modelling and reflection code.</p></div>
+  </article>
+</div></section>
+
+<section id="background" class="wrap back">
+  <h2>Background</h2>
+  <dl>
+    <div><dt>MSc Artificial Intelligence, Distinction</dt><dd>University of Essex, 2025 to 2026</dd></div>
+    <div><dt>Bachelor’s Degree in Computer and Communications Engineering</dt><dd>Alexandria University, 2021 to 2025. First-Class Honours equivalent</dd></div>
+    <div><dt>Certifications</dt><dd>Machine Learning Specialisation (DeepLearning.AI and Stanford), Python for Data Science and AI (IBM), AWS Academy: Data Engineering, Machine Learning Foundations, Cloud Foundations</dd></div>
+    <div><dt>Tools I use most</dt><dd>Python, PyTorch, OpenCV, YOLO, COLMAP, LangGraph, LangChain, scikit-learn, FastAPI, SQL, Java, Docker, Git, Linux. Currently learning C# and .NET</dd></div>
+  </dl>
+</section>
+</main>
+<footer><div class="wrap">
+  <h2>Let’s talk</h2>
+  <p>I’m based in Colchester, UK, and happy to relocate.</p>
+  <p class="links"><a href={mail}>moustafa-aboul-kheir@outlook.com</a><a href={li}>LinkedIn</a><a href={gh}>GitHub</a><a href="/Moustafa_AbouElkheir_CV.pdf">CV (PDF)</a></p>
+</div></footer>
+<script is:inline src="/lines.js"></script>
+<script is:inline src="/page.js"></script>
+</body></html>
